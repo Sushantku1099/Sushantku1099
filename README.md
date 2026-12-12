@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="https://sushantos-is-a.dev"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge"></a>
+  <a href="https://sushantos.is-a.dev"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge"></a>
   <a href="https://www.linkedin.com/in/sushant-sagar-723b65338/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"></a>
   <a href="mailto:sushant1892004@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-B91C1C?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"></a>
 </p>
